@@ -21,8 +21,8 @@ Follow these steps to set up the project locally.
 
 2. **Install dependencies**
 
-```bash
-   npm install
+   ```bash
+      npm install
 
 3. **Setup environment variables**
 
