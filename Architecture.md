@@ -21,3 +21,18 @@ This project is built with a **microservices-style architecture** using Docker a
 ---
 
 ## 🗂 Folder Structure
+coffee-shop/
+├── backend/ # Express API
+├── frontend/ # Next.js app
+├── docker-compose.yml
+├── docs/ # Documentation
+└── scripts/ # Utility scripts
+
+
+---
+
+## 📦 CI/CD Pipeline
+- Linting and testing on pull requests
+- Docker image builds and pushes
+- Auto-deployment to AWS and Vercel
+
