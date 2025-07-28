@@ -30,5 +30,5 @@ Follow these steps to set up the project locally.
 
 4. **Run with Docker Compose**
 
-```bash
-   docker-compose up -d
+   ```bash
+      docker-compose up -d
